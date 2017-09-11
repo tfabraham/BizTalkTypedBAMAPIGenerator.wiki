@@ -7,3 +7,5 @@ Here are some questions and answer discussions from the original CodePlex site:
 [What to Reference?](https://github.com/tfabraham/BizTalkTypedBAMAPIGenerator/wiki/What-to-reference%3F)
 
 [MessageEventStream Support](https://github.com/tfabraham/BizTalkTypedBAMAPIGenerator/wiki/MessageEventStream-Support)
+
+[Activity Remains Active in Bam*_Active Table Using Continuation](https://github.com/tfabraham/BizTalkTypedBAMAPIGenerator/wiki/Activity-remains-active-in-Bam*_Active-table-using-continuation)
